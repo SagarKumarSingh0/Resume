@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 2.5rem 2rem;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00ffff;
+      -webkit-backdrop-filter: blur(5px);
+      backdrop-filter: blur(5px);
+      animation: fadeUp 0.6s ease-out both;
+    }
+
+    .check {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 1.2rem;
+      border-radius: 50%;
+      border: 3px solid #5d9cec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: pop 0.5s 0.3s ease-out both;
+    }
+
+    .check::after {
+      content: '';
+      width: 18px;
+      height: 34px;
+      margin-top: -6px;
+      border: solid #5d9cec;
+      border-width: 0 4px 4px 0;
+      transform: rotate(45deg);
+    }
+
+    h1 { color: #5d9cec; margin-bottom: 0.8rem; font-weight: 600; }
+    p { color: #d8dce6; }
+
+    a {
+      color: #5d9cec;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 10px 20px;
+      border: 1px solid #5d9cec;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    a:hover, a:focus-visible {
+      background: #5d9cec;
+      color: #fff;
+      outline: none;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(93, 156, 236, 0.4);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pop {
+      from { opacity: 0; transform: scale(0.5); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .container, .check { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="check" aria-hidden="true"></div>
+    <h1>Thank You!</h1>
+    <p>Your message has been sent successfully.</p>
+    <p>I'll get back to you soon.</p>
+    <a href="https://resume-orcin-three.vercel.app/">&larr; Back to Resume</a>
+  </div>
+
+  <script data-agents="6">
+/*!
+ * page-swarm.js - "agents building the page live" effect (inline version).
+ * Options (data- attributes on this script tag): agents (1-12), speed (1 = normal),
+ * max (max elements, default 80), scroll ("false" to disable auto-scroll)
+ */
+(function () {
+  if (window.__pageSwarm) return;
+  window.__pageSwarm = true;
+
+  var me = document.currentScript;
+  var cfg = (me && me.dataset) || {};
+  var N = Math.min(12, Math.max(1, +cfg.agents || 6));
+  var SPEED = +cfg.speed || 1;
+  var MAX = +cfg.max || 80;
+  var AUTOSCROLL = cfg.scroll !== 'false';
+
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var SEL = 'h1,h2,h3,h4,h5,h6,p,li,img,video,button,a,input,textarea,blockquote,figure,table';
+  // >>> Cursor + selection box color. Change ONLY this line. <<<
+  var COLOR = '#8cabdb';
+
+  var html = document.documentElement;
+  var style = document.createElement('style');
+  style.textContent =
+    'html.psw-pre :is(' + SEL + '){opacity:0!important}' +
+    '[data-psw=h]{opacity:0!important}' +
+    '[data-psw=v]{transition:opacity .6s ease}' +
+    '.psw-layer{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:2147483646;overflow:hidden;transition:opacity .6s}' +
+    '.psw-cur{position:absolute;left:0;top:0;transition:transform .8s cubic-bezier(.4,0,.2,1);will-change:transform}' +
+    '.psw-cur svg{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}' +
+    '.psw-box{position:absolute;border:1px solid;box-sizing:border-box;opacity:0;transition:opacity .2s}' +
+    '.psw-box i{position:absolute;width:6px;height:6px;background:#fff;border:1px solid ' + COLOR + ';box-sizing:border-box}' +
+    '.psw-box i:nth-child(1){left:-4px;top:-4px}.psw-box i:nth-child(2){right:-4px;top:-4px}' +
+    '.psw-box i:nth-child(3){left:-4px;bottom:-4px}.psw-box i:nth-child(4){right:-4px;bottom:-4px}' +
+    '.psw-box em{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);font:600 10px/1.4 system-ui,sans-serif;color:#fff;padding:1px 5px;border-radius:3px;white-space:nowrap;font-style:normal}';
+  (document.head || html).appendChild(style);
+  html.classList.add('psw-pre');
+
+  var layer, stopped = false, started = false;
+
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+  function revealAll() {
+    stopped = true;
+    [].forEach.call(document.querySelectorAll('[data-psw]'), function (e) { e.removeAttribute('data-psw'); });
+    html.classList.remove('psw-pre');
+    if (layer) layer.remove();
+  }
+
+  function start() {
+    if (started) return;
+    started = true;
+    try { build(); } catch (err) { revealAll(); }
+  }
+
+  function build() {
+    var all = [].slice.call(document.querySelectorAll(SEL));
+    var els = all.filter(function (e) {
+      var r = e.getBoundingClientRect();
+      if (r.width < 8 || r.height < 8) return false;
+      for (var c = e; c && c !== document.body; c = c.parentElement) {
+        if (getComputedStyle(c).position === 'fixed') return false;
+      }
+      return true;
+    });
+    // keep outermost blocks only (skip e.g. an <a> inside a <li>)
+    var set = new Set(els);
+    els = els.filter(function (e) {
+      for (var p = e.parentElement; p; p = p.parentElement) if (set.has(p)) return false;
+      return true;
+    }).slice(0, MAX);
+
+    if (!els.length) { html.classList.remove('psw-pre'); return; }
+
+    els.forEach(function (e) { e.setAttribute('data-psw', 'h'); });
+    html.classList.remove('psw-pre');
+
+    layer = document.createElement('div');
+    layer.className = 'psw-layer';
+    layer.style.height = Math.max(html.scrollHeight, innerHeight) + 'px';
+    html.appendChild(layer);
+
+    var front = -1;
+    var queue = els.map(function (_, i) { return i; });
+
+    function makeBox(x, y, w, h, color) {
+      var b = document.createElement('div');
+      b.className = 'psw-box';
+      b.style.cssText = 'left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;height:' + h + 'px;border-color:' + color;
+      b.innerHTML = '<i></i><i></i><i></i><i></i><em style="background:' + color + '">' + Math.round(w) + ' × ' + Math.round(h) + '</em>';
+      layer.appendChild(b);
+      b.getBoundingClientRect();
+      b.style.opacity = 1;
+      return b;
+    }
+
+    function agent(n) {
+      var color = COLOR;
+      var cur = document.createElement('div');
+      cur.className = 'psw-cur';
+      cur.innerHTML = '<svg width="18" height="22" viewBox="0 0 18 22"><path d="M1.5 1.5v16.2l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5 6.3-.2z" fill="' + color + '" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+      cur.style.transform = 'translate(' + (Math.random() * innerWidth) + 'px,' + (scrollY + Math.random() * innerHeight) + 'px)';
+      layer.appendChild(cur);
+
+      return (async function () {
+        await sleep(n * 250 / SPEED);
+        while (queue.length && !stopped) {
+          var i = queue.shift(), el = els[i];
+          var r = el.getBoundingClientRect();
+          var x = r.left + scrollX, y = r.top + scrollY;
+          if (AUTOSCROLL && i > front) {
+            front = i;
+            if (r.top < 80 || r.top > innerHeight - 160) {
+              scrollTo({ top: Math.max(0, y - innerHeight * 0.3), behavior: 'smooth' });
+            }
+          }
+          cur.style.transform = 'translate(' + (x - 2) + 'px,' + (y - 2) + 'px)';
+          await sleep(800 / SPEED);
+          if (stopped) return;
+          var b = makeBox(x, y, r.width, r.height, color);
+          await sleep(350 / SPEED);
+          if (stopped) return;
+          el.setAttribute('data-psw', 'v');
+          b.style.opacity = 0;
+          setTimeout(function (e, bx) {
+            e.removeAttribute('data-psw');
+            bx.remove();
+          }.bind(null, el, b), 700);
+          await sleep((150 + Math.random() * 250) / SPEED);
+        }
+      })();
+    }
+
+    var jobs = [];
+    for (var n = 0; n < N; n++) jobs.push(agent(n));
+    Promise.all(jobs).then(function () {
+      if (stopped) return;
+      layer.style.opacity = 0;
+      setTimeout(revealAll, 800);
+    });
+
+    // failsafe: never leave the page hidden
+    setTimeout(revealAll, 45000 / SPEED);
+  }
+
+  if (document.readyState === 'complete') start();
+  else {
+    window.addEventListener('load', start);
+    setTimeout(start, 3000); // don't wait forever for slow images
+  }
+})();
+  </script>
+</body>
+</html>

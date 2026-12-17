@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sagar Kumar Singh - Interactive Resume</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <div class="bubbles">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <div class="profile">
+        <img src="sagar.jpeg" alt="Sagar Kumar Singh" class="profile-img floating">
+        <h1>Sagar Kumar Singh</h1>
+        <p>Web Developer | Data Entry</p>
+      </div>
+      <button class="tab-button active" data-section="about">
+        <i class="fas fa-user"></i> About Me
+      </button>
+      <button class="tab-button" data-section="skills">
+        <i class="fas fa-code"></i> Skills
+      </button>
+      <button class="tab-button" data-section="education">
+        <i class="fas fa-graduation-cap"></i> Education
+      </button>
+      <button class="tab-button" data-section="projects">
+        <i class="fas fa-project-diagram"></i> Projects
+      </button>
+      <button class="tab-button" data-section="contact">
+        <i class="fas fa-envelope"></i> Contact
+      </button>
+    </div>
+    <div class="content" id="main-content">
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a B.Tech CSE (AI/ML) graduate, class of 2026, with hands-on experience building responsive websites using HTML, CSS and JavaScript. I'm also comfortable with data entry work: I type fast, pay attention to detail and keep records accurate and organized. I learn quickly, stay consistent with deadlines, and I'm ready to join immediately.</p>
+
+        <div class="contact-info">
+          <a href="mailto:singhsagarkumar0@gmail.com" class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>singhsagarkumar0@gmail.com</span>
+          </a>
+          <a href="tel:+917970804528" class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>7970804528</span>
+          </a>
+          <a href="https://www.google.com/maps/place/Raxaul,+Bihar+845305" target="_blank" rel="noopener" class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Raxaul Bihar, 845305</span>
+          </a>
+          <a href="https://recipe-finder-client-sand.vercel.app/" target="_blank" rel="noopener" class="contact-item">
+            <i class="fas fa-globe"></i>
+            <span>Recipe-finder.vercel.app</span>
+          </a>
+          <a href="Sagar_Kumar_Singh_Resume_CSE.pdf" target="_blank" rel="noopener" class="contact-item">
+            <i class="fas fa-file-pdf"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/SagarKumarSingh0" target="_blank" rel="noopener" title="Visit my GitHub profile"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/sagar-kumar-singh-4829612b2/" target="_blank" rel="noopener" title="Connect with me on LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/HELL_YTT" title="Follow me on Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com/mr_s2_rajput/" target="_blank" rel="noopener" title="Follow me on Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+          <div class="skill-category">
+            <h3>Frontend</h3>
+            <div class="skill" data-level="95">
+              <p>HTML/CSS</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="90">
+              <p>JavaScript</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="85">
+              <p>React</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="75">
+              <p>Vue.js</p>
+              <div class="skill-bar"></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>Backend</h3>
+            <div class="skill" data-level="85">
+              <p>Node.js</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="80">
+              <p>Express</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="70">
+              <p>Java</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="75">
+              <p>MongoDB</p>
+              <div class="skill-bar"></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>Other</h3>
+            <div class="skill" data-level="85">
+              <p>Git</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="85">
+              <p>Visual Studio Code</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="60">
+              <p>Google Colab</p>
+              <div class="skill-bar"></div>
+            </div>
+            <div class="skill" data-level="65">
+              <p>UI/UX Design</p>
+              <div class="skill-bar"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2022 - 2026</div>
+            <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+            <p class="timeline-subtitle">Siddartha Institute of Science & Technology, Puttur, Andhra Pradesh</p>
+            <ul>
+              <li>GPA: 7.30/10.0</li>
+              <li>Specialization: Artificial Intelligence</li>
+              <li>Senior Project: Developed a website for Hackthen event.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2020 - 2022</div>
+            <h3 class="timeline-title">Intermediate</h3>
+            <p class="timeline-subtitle">Shiv Sankar Singh collage, Ramgarwha Bihar</p>
+            <ul>
+              <li>Stream: Science (Physics, Chemistry, and Mathematics)</li>
+              <li>Completed intermediate education with a focus on Mathematics, Physics, and Chemistry. Developed foundational knowledge of scientific concepts and analytical thinking through academic studies and self-learning.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2019 - 2020</div>
+            <h3 class="timeline-title">Matriculation</h3>
+            <p class="timeline-subtitle">Shiv Sankar Singh collage, Ramgarwha Bihar</p>
+            <ul>
+              <li>Science Student</li>
+              <li>Completed matriculation with a focus on Mathematics, Science, and English. Developed fundamental academic skills, problem-solving abilities, and a strong foundation for further education.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>E-commerce Platform</h3>
+            <p>A full-featured online store with product management, cart functionality, and payment processing.</p>
+            <div class="tech">
+              <span><a href="https://github.com/SagarKumarSingh0/e-commerce-platform">GitHub Repositorie</a></span>
+              <span><a href="https://e-commerce-platform-29a5.onrender.com/">Visit Website</a></span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Task Management App</h3>
+            <p>Collaborative task management tool with real-time updates and team features.</p>
+            <div class="tech">
+              <span><a href="https://github.com/SagarKumarSingh0/task-manager-2.0">GitHub Repositorie</a></span>
+              <span><a href="https://task-manager-20-frontend.vercel.app/">Visit Website</a></span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Weather Dashboard</h3>
+            <p>Interactive weather application with 5-day forecasts and location search.</p>
+            <div class="tech">
+              <span><a href="https://github.com/SagarKumarSingh0/Weather_Dashboard">GitHub Repositorie</a></span>
+              <span><a href="https://weather-dashboard-tau-rouge.vercel.app/">Visit Website</a></span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Recipe Finder</h3>
+            <p>Search and save recipes with nutritional information and meal planning.</p>
+            <div class="tech">
+              <span><a href="https://github.com/SagarKumarSingh0/recipe-finder-server">GitHub Repositorie</a></span>
+              <span><a href="https://recipe-finder-client-sand.vercel.app/">Visit Website</a></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form" action="https://formsubmit.co/ajax/singhsagarkumar0@gmail.com" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://resume-orcin-three.vercel.app/thanks.html">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="_subject" placeholder=" " required>
+            <label for="subject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </div>
+  </div>
+  <script src="page-swarm.js" data-agents="6" ></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>  
+</body>
+</html>
